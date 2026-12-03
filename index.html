@@ -1,0 +1,3436 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Author Visibility Agency | Book Marketing & Creative Storytelling</title>
+
+<meta name="description" content="Author Visibility Agency helps authors promote their books through strategic marketing, Amazon optimization, Goodreads marketing, literary publicity, reader engagement and creative video production.">
+
+<meta name="theme-color" content="#0b2348">
+
+<!-- OFFICIAL COMPANY FAVICON -->
+
+<link rel="icon" type="image/jpeg" href="./auto%20visi.jpeg">
+<link rel="shortcut icon" type="image/jpeg" href="./auto%20visi.jpeg">
+<link rel="apple-touch-icon" href="./auto%20visi.jpeg">
+
+<style>
+
+/* ========================================
+   BRAND COLORS
+======================================== */
+
+:root {
+    --navy: #0b2348;
+    --dark: #06152e;
+    --navy-light: #193b65;
+    --gold: #bd8e38;
+    --gold-light: #efd195;
+    --gold-dark: #89601d;
+    --white: #ffffff;
+    --cream: #faf8f3;
+    --text: #172b46;
+    --muted: #606d80;
+    --border: #e5e2dc;
+    --shadow: 0 15px 45px rgba(11,35,72,.09);
+}
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.8;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+    font-weight: normal;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+button, summary {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+section {
+    padding: 95px 0;
+}
+
+.section-label {
+    display: inline-block;
+    font-size: 11px;
+    color: var(--gold-dark);
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.section-heading {
+    max-width: 780px;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: clamp(34px, 4.5vw, 55px);
+    margin-bottom: 20px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.center {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.white-section {
+    background: white;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 27px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-gold {
+    background: var(--gold-light);
+    color: var(--navy);
+}
+
+.btn-gold:hover {
+    background: #fae7bd;
+}
+
+.btn-navy {
+    background: var(--navy);
+    color: white;
+}
+
+.btn-navy:hover {
+    background: var(--navy-light);
+}
+
+.btn-outline {
+    color: white;
+    border-color: rgba(255,255,255,.5);
+}
+
+.btn-outline:hover {
+    background: rgba(255,255,255,.1);
+}
+
+.text-link {
+    color: var(--gold-dark);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   TOP CONTACT BAR
+======================================== */
+
+.top-bar {
+    background: var(--dark);
+    color: #dce4ef;
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.top-bar a {
+    overflow-wrap: anywhere;
+}
+
+.top-bar a:hover {
+    color: var(--gold-light);
+}
+
+/* ========================================
+   HEADER AND COMPANY LOGO
+======================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 3px 20px rgba(11,35,72,.04);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 105px;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* IMPORTANT: OFFICIAL LOGO SIZE */
+
+.logo img {
+    width: 210px;
+    height: 95px;
+    object-fit: contain;
+    object-position: center;
+}
+
+.logo-fallback {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--navy);
+    line-height: 1.2;
+}
+
+.logo-fallback small {
+    display: block;
+    color: var(--gold-dark);
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--gold-dark);
+}
+
+.nav-links .btn {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    border: 1px solid var(--border);
+    background: white;
+    color: var(--navy);
+    font-size: 25px;
+    padding: 5px 12px;
+    border-radius: 4px;
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero {
+    background:
+        radial-gradient(
+            ellipse at 85% 20%,
+            rgba(189,142,56,.18),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            var(--dark),
+            var(--navy),
+            var(--navy-light)
+        );
+
+    color: white;
+    padding: 120px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.hero .section-label {
+    color: var(--gold-light);
+}
+
+.hero h1 {
+    font-size: clamp(46px, 6.5vw, 84px);
+    letter-spacing: -2px;
+    line-height: 1.07;
+    margin-bottom: 28px;
+}
+
+.hero h1 em {
+    color: var(--gold-light);
+}
+
+.hero p {
+    font-size: 18px;
+    color: #d5dfed;
+    max-width: 620px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-note {
+    display: block;
+    font-size: 12px;
+    color: #c0ccdd;
+    margin-top: 26px;
+}
+
+/* ========================================
+   DECORATIVE BOOK DESIGN
+======================================== */
+
+.book-display {
+    min-height: 440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(239,209,149,.25);
+    background: rgba(255,255,255,.025);
+    border-radius: 10px;
+}
+
+.book-display::before {
+    content: "";
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 1px solid rgba(239,209,149,.25);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 35px rgba(239,209,149,.035),
+        0 0 0 70px rgba(239,209,149,.025);
+}
+
+.book {
+    position: relative;
+    width: 230px;
+    aspect-ratio: 2 / 3;
+    padding: 22px;
+    color: var(--navy);
+    background: #efe4cb;
+    border-left: 10px solid var(--gold);
+    border-radius: 2px 7px 7px 2px;
+    box-shadow:
+        8px 5px 0 #d5c8a9,
+        12px 8px 0 #b7a98a,
+        25px 30px 55px rgba(0,0,0,.4);
+    animation: floatBook 7s ease-in-out infinite;
+}
+
+.book-inner {
+    height: 100%;
+    border: 1px solid var(--gold);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+}
+
+.book-small {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+.book-title {
+    font-family: Georgia, serif;
+    font-size: 33px;
+    line-height: 1.15;
+}
+
+.book-line {
+    width: 45px;
+    height: 2px;
+    background: var(--gold);
+    margin: 25px 0;
+}
+
+.book-caption {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+@keyframes floatBook {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(-5deg);
+    }
+}
+
+/* ========================================
+   PLATFORM STRIP
+======================================== */
+
+.platform-strip {
+    padding: 30px 0;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+.platform-label {
+    text-align: center;
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.platforms {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+/* ========================================
+   AGENCY PHILOSOPHY
+======================================== */
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.two-column h2 {
+    font-size: clamp(34px, 4vw, 53px);
+    margin-bottom: 24px;
+}
+
+.two-column p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.principle {
+    display: flex;
+    gap: 22px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.principle:last-child {
+    border-bottom: 0;
+}
+
+.principle-number {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.principle h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.principle p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* ========================================
+   BOOK MARKETING SERVICES
+======================================== */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    transition: .3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    box-shadow: var(--shadow);
+}
+
+.service-number {
+    color: var(--gold-dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.service-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.service-card li {
+    font-size: 13px;
+    color: var(--muted);
+    padding: 6px 0 6px 18px;
+    position: relative;
+}
+
+.service-card li::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    position: absolute;
+    left: 0;
+    top: 15px;
+}
+
+.service-card .text-link {
+    margin-top: auto;
+}
+
+/* ========================================
+   CREATIVE STUDIO
+======================================== */
+
+.creative-studio {
+    background: var(--navy);
+    color: white;
+}
+
+.creative-studio .section-label {
+    color: var(--gold-light);
+}
+
+.creative-studio .section-heading p {
+    color: #c9d4e5;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 55px;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.video-frame {
+    padding: 10px;
+    border: 1px solid rgba(239,209,149,.4);
+    border-radius: 10px;
+    background: rgba(255,255,255,.05);
+}
+
+.video-frame video {
+    width: 100%;
+    display: block;
+    border-radius: 5px;
+    background: var(--dark);
+    max-height: 500px;
+}
+
+.video-caption {
+    color: #c9d4e5;
+    font-size: 12px;
+    padding: 12px 5px 2px;
+}
+
+.video-text h3 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.video-text p {
+    color: #c9d4e5;
+    margin-bottom: 24px;
+}
+
+.creative-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.creative-card {
+    border: 1px solid rgba(255,255,255,.18);
+    background: rgba(255,255,255,.045);
+    border-radius: 6px;
+    padding: 27px;
+    transition: .25s ease;
+}
+
+.creative-card:hover {
+    border-color: var(--gold-light);
+    background: rgba(255,255,255,.08);
+}
+
+.creative-card span {
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.creative-card h3 {
+    font-size: 25px;
+    margin: 20px 0 15px;
+}
+
+.creative-card p {
+    color: #c9d4e5;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.creative-card a {
+    color: var(--gold-light);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* ========================================
+   ABOUT SECTION AND LOGO
+======================================== */
+
+.brand-panel {
+    background: white;
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-panel img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ========================================
+   WORKING PROCESS
+======================================== */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.process-card {
+    border-top: 2px solid var(--gold);
+    padding: 28px 5px;
+}
+
+.process-number {
+    display: block;
+    font-size: 48px;
+    color: var(--gold);
+    font-family: Georgia, serif;
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.process-card h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.process-card p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* ========================================
+   PROFESSIONAL COMMITMENTS
+======================================== */
+
+.commitments {
+    background: #eee8db;
+}
+
+.commitment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.commitment h3 {
+    font-size: 27px;
+    margin-bottom: 14px;
+}
+
+.commitment p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* ========================================
+   FREQUENTLY ASKED QUESTIONS
+======================================== */
+
+.faq-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-list details {
+    border-bottom: 1px solid var(--border);
+    padding: 22px 0;
+}
+
+.faq-list summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 17px;
+    font-weight: 600;
+    list-style: none;
+}
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-list summary::after {
+    content: "+";
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.faq-list details[open] summary::after {
+    content: "−";
+}
+
+.faq-list details p {
+    padding: 15px 30px 5px 0;
+    font-size: 15px;
+    color: var(--muted);
+}
+
+/* ========================================
+   CONTACT SECTION
+======================================== */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    font-size: clamp(34px, 4.5vw, 55px);
+    margin-bottom: 22px;
+}
+
+.contact-info p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.email-box {
+    background: white;
+    padding: 23px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    margin: 28px 0;
+}
+
+.email-box strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.email-box a {
+    color: var(--gold-dark);
+    overflow-wrap: anywhere;
+}
+
+.contact-form {
+    padding: 35px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.contact-form h3 {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.form-description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    background: #fcfbf8;
+    color: var(--navy);
+    padding: 13px 15px;
+    border: 1px solid #d8d8d8;
+    border-radius: 4px;
+}
+
+.form-group textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+.contact-form .btn {
+    width: 100%;
+}
+
+.form-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 16px;
+}
+
+/* ========================================
+   LEGAL POLICIES
+======================================== */
+
+.legal {
+    background: white;
+    border-top: 1px solid var(--border);
+}
+
+.legal-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.policy {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    margin-bottom: 18px;
+}
+
+.policy summary {
+    padding: 22px 26px;
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+.policy-content {
+    padding: 0 26px 28px;
+}
+
+.policy-content h3 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 24px 0 10px;
+}
+
+.policy-content p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.policy-content a {
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+}
+
+/* ========================================
+   FINAL CALL TO ACTION
+======================================== */
+
+.final-cta {
+    background: linear-gradient(
+        135deg,
+        var(--navy),
+        var(--navy-light)
+    );
+    color: white;
+    text-align: center;
+    padding: 85px 0;
+}
+
+.final-cta .section-label {
+    color: var(--gold-light);
+}
+
+.final-cta h2 {
+    font-size: clamp(35px, 5vw, 58px);
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+.final-cta p {
+    color: #c9d4e5;
+    max-width: 650px;
+    margin: 0 auto 28px;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.footer {
+    background: var(--dark);
+    color: #c9d4e5;
+    padding: 65px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.footer-brand img {
+    width: 220px;
+    height: auto;
+    object-fit: contain;
+    background: white;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.footer h3 {
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.footer a:hover {
+    color: var(--gold-light);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 23px;
+    border-top: 1px solid rgba(255,255,255,.12);
+}
+
+.footer-bottom p {
+    font-size: 12px;
+}
+
+/* ========================================
+   BACK TO TOP BUTTON
+======================================== */
+
+.back-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 900;
+    width: 46px;
+    height: 46px;
+    background: var(--navy);
+    color: white;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    font-size: 22px;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transition: .25s;
+}
+
+.back-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .hero-grid {
+        gap: 35px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .creative-grid,
+    .process-grid,
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    section {
+        padding: 70px 0;
+    }
+
+    .navbar {
+        min-height: 95px;
+    }
+
+    .logo img {
+        width: 180px;
+        height: 85px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 25px 5%;
+        box-shadow: var(--shadow);
+        border-bottom: 1px solid var(--border);
+        gap: 0;
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 10px 0;
+    }
+
+    .hero-grid,
+    .two-column,
+    .video-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .book-display {
+        min-height: 390px;
+    }
+
+    .commitment-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 540px) {
+
+    .top-bar .container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .top-bar .tagline {
+        display: none;
+    }
+
+    .logo img {
+        width: 160px;
+        height: 80px;
+    }
+
+    .services-grid,
+    .creative-grid,
+    .process-grid,
+    .footer-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .service-card,
+    .contact-form {
+        padding: 24px;
+    }
+
+    .book {
+        width: 195px;
+    }
+
+    .book-title {
+        font-size: 27px;
+    }
+
+    .book-display {
+        min-height: 350px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ========================================
+     TOP CONTACT BAR
+========================================= -->
+
+<div class="top-bar">
+    <div class="container">
+
+        <span class="tagline">
+            Professional Book Marketing & Creative Storytelling
+        </span>
+
+        <a href="mailto:admin@authorvisibilityagency.com">
+            admin@authorvisibilityagency.com
+        </a>
+
+    </div>
+</div>
+
+<!-- ========================================
+     HEADER AND OFFICIAL LOGO
+========================================= -->
+
+<header class="header">
+
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a href="#home" class="logo">
+
+            <img src="./auto%20visi.jpeg"
+                 alt="Author Visibility Agency"
+                 onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+
+            <span class="logo-fallback" hidden>
+                AUTHOR VISIBILITY
+                <small>AGENCY</small>
+            </span>
+
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-controls="navLinks"
+                aria-expanded="false">
+
+            &#9776;
+
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#creative">Creative Studio</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#faq">FAQ</a></li>
+
+            <li>
+                <a href="#contact" class="btn btn-navy">
+                    Work With Us
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- ========================================
+     HOME SECTION
+========================================= -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <div>
+
+            <span class="section-label">
+                Book Marketing & Creative Storytelling
+            </span>
+
+            <h1>
+                More books.<br>
+                More readers.<br>
+                <em>More impact.</em>
+            </h1>
+
+            <p>
+                Your book deserves more than a moment of attention.
+                At Author Visibility Agency, we develop research-led
+                marketing strategies and creative campaigns that
+                connect your work with the readers it was written for.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact" class="btn btn-gold">
+                    Discuss Your Book &rarr;
+                </a>
+
+                <a href="#services" class="btn btn-outline">
+                    Explore Our Services
+                </a>
+
+            </div>
+
+            <span class="hero-note">
+                Independent Authors &middot;
+                Traditionally Published Authors &middot;
+                Publishers
+            </span>
+
+        </div>
+
+        <div class="book-display" aria-hidden="true">
+
+            <div class="book">
+
+                <div class="book-inner">
+
+                    <span class="book-small">
+                        Author Visibility
+                    </span>
+
+                    <div class="book-title">
+                        Stories<br>
+                        worth<br>
+                        discovering.
+                    </div>
+
+                    <div class="book-line"></div>
+
+                    <span class="book-caption">
+                        Every Story Matters
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     MARKETING PLATFORMS
+========================================= -->
+
+<div class="platform-strip">
+
+    <div class="container">
+
+        <p class="platform-label">
+            Platforms and communities we work across
+        </p>
+
+        <div class="platforms">
+
+            <span>Amazon</span>
+            <span>Goodreads</span>
+            <span>Book Clubs</span>
+            <span>Literary Media</span>
+            <span>Bookstores</span>
+            <span>Libraries</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ========================================
+     OUR PHILOSOPHY
+========================================= -->
+
+<section class="white-section">
+
+    <div class="container two-column">
+
+        <div>
+
+            <span class="section-label">Our Philosophy</span>
+
+            <h2>
+                We begin with the book, not a marketing package.
+            </h2>
+
+            <p>
+                Every book has its own purpose, audience and
+                opportunity. A literary novel requires a different
+                approach from a children's story, a memoir or a
+                nonfiction work.
+            </p>
+
+            <p>
+                Our work begins by understanding what makes your
+                book distinctive, identifying the readers who will
+                value it and developing a considered strategy
+                around those discoveries.
+            </p>
+
+            <a href="#about" class="text-link">
+                Discover our approach &rarr;
+            </a>
+
+        </div>
+
+        <div>
+
+            <article class="principle">
+
+                <span class="principle-number">01</span>
+
+                <div>
+                    <h3>Research Before Promotion</h3>
+
+                    <p>
+                        We study your book, its positioning,
+                        readership and existing visibility before
+                        recommending a campaign.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="principle">
+
+                <span class="principle-number">02</span>
+
+                <div>
+                    <h3>Relevant Visibility</h3>
+
+                    <p>
+                        We focus on meaningful discovery among
+                        relevant readers and communities rather
+                        than exposure without direction.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="principle">
+
+                <span class="principle-number">03</span>
+
+                <div>
+                    <h3>Clear Collaboration</h3>
+
+                    <p>
+                        Defined deliverables, transparent
+                        communication and progress reporting
+                        throughout your engagement.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     BOOK MARKETING SERVICES
+========================================= -->
+
+<section id="services">
+
+    <div class="container">
+
+        <div class="section-heading center">
+
+            <span class="section-label">Our Expertise</span>
+
+            <h2>
+                Strategic book marketing.<br>
+                Meaningful reader connections.
+            </h2>
+
+            <p>
+                Comprehensive book promotion services designed
+                around your literary work, intended audience
+                and long-term publishing goals.
+            </p>
+
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    01 / STRATEGY
+                </span>
+
+                <h3>Book Positioning & Audience Research</h3>
+
+                <p>
+                    Establish a clear identity for your book
+                    and identify the readers most likely to
+                    appreciate your work.
+                </p>
+
+                <ul>
+                    <li>Audience and market research</li>
+                    <li>Comparable-title analysis</li>
+                    <li>Editorial positioning</li>
+                    <li>Strategic marketing recommendations</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Book Positioning">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    02 / DISCOVERABILITY
+                </span>
+
+                <h3>Amazon Visibility Optimization</h3>
+
+                <p>
+                    Strengthen your book's retail presentation
+                    and improve its relevance to reader searches.
+                </p>
+
+                <ul>
+                    <li>Amazon book page audit</li>
+                    <li>Keyword and category research</li>
+                    <li>Book description optimization</li>
+                    <li>Author profile recommendations</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Amazon Visibility">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    03 / READER DISCOVERY
+                </span>
+
+                <h3>Goodreads Marketing</h3>
+
+                <p>
+                    Establish a stronger presence within
+                    relevant book-focused communities.
+                </p>
+
+                <ul>
+                    <li>Goodreads author profile review</li>
+                    <li>Relevant Listopia research</li>
+                    <li>Reader community identification</li>
+                    <li>Authentic reader engagement</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Goodreads Marketing">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    04 / COMMUNITY
+                </span>
+
+                <h3>Book Club & Reader Outreach</h3>
+
+                <p>
+                    Connect your book with reading groups
+                    and communities that share a genuine
+                    interest in its subject and themes.
+                </p>
+
+                <ul>
+                    <li>Qualified book club research</li>
+                    <li>Personalized outreach</li>
+                    <li>Reading discussion guides</li>
+                    <li>Engagement and follow-up reporting</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Book Club Outreach">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    05 / PUBLICITY
+                </span>
+
+                <h3>Literary Publicity & Media Outreach</h3>
+
+                <p>
+                    Create opportunities for your book and
+                    expertise to be discovered through
+                    relevant publications and media platforms.
+                </p>
+
+                <ul>
+                    <li>Podcast and publication research</li>
+                    <li>Personalized media pitches</li>
+                    <li>Reviewer outreach</li>
+                    <li>Author interview positioning</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Literary Publicity">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    06 / CAMPAIGNS
+                </span>
+
+                <h3>Book Launch & Relaunch Campaigns</h3>
+
+                <p>
+                    Introduce a new publication or develop
+                    renewed interest in an existing book
+                    through coordinated promotional activities.
+                </p>
+
+                <ul>
+                    <li>Launch and relaunch planning</li>
+                    <li>Campaign messaging</li>
+                    <li>Promotional content development</li>
+                    <li>Visibility and outreach schedules</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Book Launch Campaign">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    07 / ADVERTISING
+                </span>
+
+                <h3>Amazon & Paid Advertising</h3>
+
+                <p>
+                    Develop focused advertising campaigns
+                    supported by clear targeting, budgets
+                    and measurable performance indicators.
+                </p>
+
+                <ul>
+                    <li>Campaign strategy and setup</li>
+                    <li>Keyword and audience targeting</li>
+                    <li>Budget and bid management</li>
+                    <li>Performance reporting</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Paid Advertising">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    08 / AUTHOR IDENTITY
+                </span>
+
+                <h3>Author Branding & Digital Presence</h3>
+
+                <p>
+                    Establish a consistent and credible
+                    identity across the platforms where
+                    readers discover your literary work.
+                </p>
+
+                <ul>
+                    <li>Author biography development</li>
+                    <li>Author website design</li>
+                    <li>Professional media kits</li>
+                    <li>Brand messaging and positioning</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Author Branding">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    09 / ENGAGEMENT
+                </span>
+
+                <h3>Social Media & Email Marketing</h3>
+
+                <p>
+                    Develop content and communication
+                    strategies that encourage lasting
+                    relationships with your readership.
+                </p>
+
+                <ul>
+                    <li>Social media content strategy</li>
+                    <li>Reader newsletter planning</li>
+                    <li>Content calendars</li>
+                    <li>Email campaign development</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Social Media and Email">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    10 / RETAIL & INSTITUTIONS
+                </span>
+
+                <h3>Bookstore, Library & Educator Outreach</h3>
+
+                <p>
+                    Identify relevant opportunities for
+                    your book within retail, educational
+                    and institutional environments.
+                </p>
+
+                <ul>
+                    <li>Distribution readiness review</li>
+                    <li>Independent bookstore research</li>
+                    <li>Library and educator outreach</li>
+                    <li>Professional book pitches</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Bookstore and Library Outreach">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    11 / BOOK PRESENTATION
+                </span>
+
+                <h3>Book Design & Presentation</h3>
+
+                <p>
+                    Develop a professional visual identity
+                    that reflects your book's content,
+                    genre and intended readership.
+                </p>
+
+                <ul>
+                    <li>Book cover evaluation</li>
+                    <li>Visual positioning</li>
+                    <li>Cover and interior design</li>
+                    <li>Digital and print presentation</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Book Design">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="service-card">
+
+                <span class="service-number">
+                    12 / LONG-TERM STRATEGY
+                </span>
+
+                <h3>Reader Authority & Brand Development</h3>
+
+                <p>
+                    Extend your book's relevance beyond
+                    its publication date and establish
+                    a foundation for long-term visibility.
+                </p>
+
+                <ul>
+                    <li>Author expertise positioning</li>
+                    <li>Educational content development</li>
+                    <li>Long-term reader engagement</li>
+                    <li>Backlist visibility strategy</li>
+                </ul>
+
+                <a href="#contact"
+                   class="text-link"
+                   data-service="Reader Authority">
+
+                    Discuss This Service &rarr;
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     CREATIVE STUDIO
+========================================= -->
+
+<section class="creative-studio" id="creative">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Author Visibility Creative Studio
+            </span>
+
+            <h2>Bring your book beyond the page.</h2>
+
+            <p>
+                Combining storytelling, creative direction
+                and modern video production to introduce
+                literary works through compelling visual
+                experiences.
+            </p>
+
+        </div>
+
+        <div class="video-grid">
+
+            <div class="video-frame">
+
+                <!-- OFFICIAL ANIMATED STORY VIDEO -->
+
+                <video controls
+                       playsinline
+                       preload="metadata"
+                       aria-label="Animated story production sample">
+
+                    <source src="./sample.mp4" type="video/mp4">
+
+                    Your browser does not support video playback.
+
+                    <a href="./sample.mp4">
+                        Open the sample video.
+                    </a>
+
+                </video>
+
+                <p class="video-caption">
+                    Author Visibility Creative Studio |
+                    Animated Story Production Sample
+                </p>
+
+            </div>
+
+            <div class="video-text">
+
+                <span class="section-label">
+                    Visual Storytelling
+                </span>
+
+                <h3>
+                    From written words to living stories.
+                </h3>
+
+                <p>
+                    We translate the atmosphere, characters
+                    and ideas of your book into visual
+                    content designed to inspire curiosity
+                    and strengthen audience engagement.
+                </p>
+
+                <p>
+                    Each production is developed around
+                    an agreed creative direction with
+                    author input and approval throughout
+                    the process.
+                </p>
+
+                <a href="#contact"
+                   class="btn btn-gold"
+                   data-service="Creative Studio">
+
+                    Discuss Your Creative Project &rarr;
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="creative-grid">
+
+            <article class="creative-card">
+
+                <span>01 / CINEMATIC</span>
+
+                <h3>Book Trailers</h3>
+
+                <p>
+                    Cinematic promotional videos that
+                    capture the atmosphere, central themes
+                    and emotional appeal of your book
+                    without revealing its most important
+                    discoveries.
+                </p>
+
+                <a href="#contact" data-service="Book Trailers">
+                    Enquire About Production &rarr;
+                </a>
+
+            </article>
+
+            <article class="creative-card">
+
+                <span>02 / ANIMATION</span>
+
+                <h3>Children's Book Animation</h3>
+
+                <p>
+                    Bring memorable characters and
+                    adventures to life through animated
+                    storytelling designed for young
+                    audiences, parents and educators.
+                </p>
+
+                <a href="#contact"
+                   data-service="Children's Book Animation">
+
+                    Enquire About Production &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="creative-card">
+
+                <span>03 / EDUCATIONAL</span>
+
+                <h3>Nonfiction Video Series</h3>
+
+                <p>
+                    Transform important ideas from
+                    nonfiction books into accessible
+                    educational videos and engaging
+                    short-form episodes.
+                </p>
+
+                <a href="#contact"
+                   data-service="Nonfiction Video Series">
+
+                    Enquire About Production &rarr;
+
+                </a>
+
+            </article>
+
+            <article class="creative-card">
+
+                <span>04 / DIGITAL CONTENT</span>
+
+                <h3>Social Media Videos</h3>
+
+                <p>
+                    Purposeful visual content designed
+                    for YouTube, Instagram, Facebook,
+                    LinkedIn and other relevant digital
+                    platforms.
+                </p>
+
+                <a href="#contact"
+                   data-service="Social Media Videos">
+
+                    Enquire About Production &rarr;
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     ABOUT AUTHOR VISIBILITY AGENCY
+========================================= -->
+
+<section id="about" class="white-section">
+
+    <div class="container two-column">
+
+        <div class="brand-panel">
+
+            <!-- OFFICIAL COMPANY LOGO -->
+
+            <img src="./auto%20visi.jpeg"
+                 alt="Author Visibility Agency official logo"
+                 loading="lazy">
+
+        </div>
+
+        <div>
+
+            <span class="section-label">
+                About Author Visibility Agency
+            </span>
+
+            <h2>
+                We believe visibility begins with understanding.
+            </h2>
+
+            <p>
+                Author Visibility Agency is a professional
+                book marketing and creative storytelling
+                agency dedicated to helping authors establish
+                meaningful connections with their intended
+                audiences.
+            </p>
+
+            <p>
+                We recognize that books represent more than
+                products. They carry experiences, ideas,
+                imagination, research and perspectives that
+                deserve to be communicated with care.
+            </p>
+
+            <p>
+                Our approach combines audience research,
+                editorial positioning, strategic promotion
+                and creative production to develop campaigns
+                that respect the individuality of each work.
+            </p>
+
+            <p>
+                Whether you are preparing your first
+                publication, developing an established
+                author brand or introducing an existing
+                book to new audiences, our focus is on
+                building a clear and relevant direction
+                for your work.
+            </p>
+
+            <a href="#contact" class="btn btn-navy">
+                Start a Conversation &rarr;
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     OUR WORKING PROCESS
+========================================= -->
+
+<section id="process">
+
+    <div class="container">
+
+        <div class="section-heading center">
+
+            <span class="section-label">
+                How We Work
+            </span>
+
+            <h2>From understanding to execution.</h2>
+
+            <p>
+                A considered and transparent process
+                connecting research, strategy, implementation
+                and continued refinement.
+            </p>
+
+        </div>
+
+        <div class="process-grid">
+
+            <article class="process-card">
+
+                <span class="process-number">01</span>
+
+                <h3>Understand Your Book</h3>
+
+                <p>
+                    We review your work, publishing
+                    background, current visibility
+                    and the goals you want to achieve.
+                </p>
+
+            </article>
+
+            <article class="process-card">
+
+                <span class="process-number">02</span>
+
+                <h3>Develop the Strategy</h3>
+
+                <p>
+                    We research relevant audiences,
+                    opportunities and marketing channels
+                    to establish a tailored campaign
+                    direction.
+                </p>
+
+            </article>
+
+            <article class="process-card">
+
+                <span class="process-number">03</span>
+
+                <h3>Agree & Execute</h3>
+
+                <p>
+                    Once the scope, investment and
+                    deliverables are agreed, we implement
+                    the approved marketing activities.
+                </p>
+
+            </article>
+
+            <article class="process-card">
+
+                <span class="process-number">04</span>
+
+                <h3>Report & Refine</h3>
+
+                <p>
+                    We provide agreed progress updates,
+                    review available performance data
+                    and identify opportunities for
+                    continued development.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     PROFESSIONAL COMMITMENTS
+========================================= -->
+
+<section class="commitments">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Our Commitments
+            </span>
+
+            <h2>Built on professional integrity.</h2>
+
+        </div>
+
+        <div class="commitment-grid">
+
+            <article class="commitment">
+
+                <h3>Respect for Your Work</h3>
+
+                <p>
+                    Marketing should accurately represent
+                    your book without compromising its
+                    message, purpose or creative identity.
+                </p>
+
+            </article>
+
+            <article class="commitment">
+
+                <h3>Transparent Collaboration</h3>
+
+                <p>
+                    We establish clear expectations,
+                    responsibilities, deliverables and
+                    investment before work begins.
+                </p>
+
+            </article>
+
+            <article class="commitment">
+
+                <h3>Authentic Reader Discovery</h3>
+
+                <p>
+                    We pursue meaningful engagement without
+                    fabricated reviews, false endorsements
+                    or misleading promotional practices.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     FREQUENTLY ASKED QUESTIONS
+========================================= -->
+
+<section id="faq" class="white-section">
+
+    <div class="container">
+
+        <div class="section-heading center">
+
+            <span class="section-label">
+                Frequently Asked Questions
+            </span>
+
+            <h2>Before we begin.</h2>
+
+            <p>
+                Useful information about working
+                with Author Visibility Agency.
+            </p>
+
+        </div>
+
+        <div class="faq-list">
+
+            <details>
+
+                <summary>
+                    Do you work with self-published authors?
+                </summary>
+
+                <p>
+                    Yes. We work with independent and
+                    traditionally published authors.
+                    Our recommendations take account
+                    of your publishing arrangement,
+                    distribution and available permissions.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Can you promote a book that is already published?
+                </summary>
+
+                <p>
+                    Absolutely. Existing books can benefit
+                    from renewed positioning, updated
+                    retail presentation, relevant reader
+                    outreach and focused relaunch campaigns.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    How much do your services cost?
+                </summary>
+
+                <p>
+                    Investment depends on the project
+                    scope, deliverables and duration.
+                    We provide a written proposal
+                    explaining the recommended services
+                    and associated costs before work begins.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Do I need to purchase every service?
+                </summary>
+
+                <p>
+                    No. We can begin with a focused
+                    engagement addressing your most
+                    important priority and develop
+                    additional activities as appropriate.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Can you guarantee book sales or bestseller rankings?
+                </summary>
+
+                <p>
+                    Our commitment is to the agreed
+                    professional work, strategic
+                    implementation and transparent
+                    reporting. Sales, rankings and
+                    media placements depend on market
+                    conditions, reader decisions and
+                    other external factors.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Will I need to travel or attend meetings?
+                </summary>
+
+                <p>
+                    Our services can be coordinated
+                    remotely through email. Activities
+                    requiring additional author participation
+                    are discussed and agreed in advance.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    How will I know what work has been completed?
+                </summary>
+
+                <p>
+                    Reporting is defined in your project
+                    scope and can include completed
+                    deliverables, outreach records,
+                    available campaign metrics and
+                    recommendations for future activities.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Can you create an animated version of my book?
+                </summary>
+
+                <p>
+                    Yes. Our Creative Studio develops
+                    animated stories, book trailers
+                    and educational videos according
+                    to an agreed production scope,
+                    creative direction and usage permissions.
+                </p>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     CONTACT SECTION
+========================================= -->
+
+<section id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="contact-info">
+
+            <span class="section-label">
+                Work With Us
+            </span>
+
+            <h2>
+                Let's find the right direction for your book.
+            </h2>
+
+            <p>
+                Tell us about your work, your publishing
+                journey and what you want to achieve.
+                We welcome conversations with authors
+                at every stage of their career.
+            </p>
+
+            <div class="email-box">
+
+                <strong>
+                    General & Project Enquiries
+                </strong>
+
+                <a href="mailto:admin@authorvisibilityagency.com">
+                    admin@authorvisibilityagency.com
+                </a>
+
+            </div>
+
+            <p>
+                Please include your book title, genre,
+                publication status and any relevant
+                links when contacting us.
+            </p>
+
+            <p>
+                You do not need to have a complete
+                marketing plan before getting in touch.
+            </p>
+
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <h3>Project Enquiry</h3>
+
+            <p class="form-description">
+                Complete this form to prepare an email
+                about your book and project.
+            </p>
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label for="name">Your Name</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           autocomplete="name"
+                           placeholder="Full name"
+                           required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           autocomplete="email"
+                           placeholder="Your email address"
+                           required>
+
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="book">Book Title</label>
+
+                <input type="text"
+                       id="book"
+                       name="book"
+                       placeholder="Title of your book"
+                       required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="service">
+                    Service of Interest
+                </label>
+
+                <select id="service" name="service">
+
+                    <option>Not sure yet</option>
+                    <option>Book Positioning</option>
+                    <option>Amazon Visibility</option>
+                    <option>Goodreads Marketing</option>
+                    <option>Book Club Outreach</option>
+                    <option>Literary Publicity</option>
+                    <option>Book Launch Campaign</option>
+                    <option>Paid Advertising</option>
+                    <option>Author Branding</option>
+                    <option>Social Media and Email</option>
+                    <option>Bookstore and Library Outreach</option>
+                    <option>Book Design</option>
+                    <option>Reader Authority</option>
+                    <option>Creative Studio</option>
+                    <option>Book Trailers</option>
+                    <option>Children's Book Animation</option>
+                    <option>Nonfiction Video Series</option>
+                    <option>Social Media Videos</option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="message">
+                    Tell Us About Your Goals
+                </label>
+
+                <textarea id="message"
+                          name="message"
+                          placeholder="Tell us about your book and what you would like to achieve..."
+                          required></textarea>
+
+            </div>
+
+            <button type="submit" class="btn btn-navy">
+
+                Prepare Email Enquiry &rarr;
+
+            </button>
+
+            <p class="form-note">
+
+                This form opens a prepared email in
+                your email application for you to review
+                and send. Please read our
+
+                <a href="#privacy" data-policy="privacy">
+                    <u>Privacy Policy</u>
+                </a>.
+
+            </p>
+
+            <noscript>
+
+                <p>
+                    Please email
+                    admin@authorvisibilityagency.com
+                    directly if JavaScript is disabled.
+                </p>
+
+            </noscript>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     LEGAL POLICIES
+========================================= -->
+
+<section class="legal" id="policies">
+
+    <div class="container">
+
+        <div class="section-heading center">
+
+            <span class="section-label">
+                Agency Information
+            </span>
+
+            <h2>Policies & Terms</h2>
+
+            <p>
+                Information about our professional
+                services, privacy practices and
+                project arrangements.
+            </p>
+
+        </div>
+
+        <div class="legal-container">
+
+            <!-- PRIVACY POLICY -->
+
+            <details class="policy" id="privacy">
+
+                <summary>Privacy Policy</summary>
+
+                <div class="policy-content">
+
+                    <h3>1. Introduction</h3>
+
+                    <p>
+                        Author Visibility Agency respects
+                        the privacy of authors, clients and
+                        website visitors. This policy explains
+                        how information shared through our
+                        website and enquiries is handled.
+                    </p>
+
+                    <h3>2. Information We Collect</h3>
+
+                    <p>
+                        Information voluntarily provided
+                        may include your name, email address,
+                        book details, publishing information
+                        and project requirements.
+                    </p>
+
+                    <h3>3. How Information Is Used</h3>
+
+                    <p>
+                        Information is used to respond to
+                        enquiries, discuss potential
+                        engagements, prepare proposals
+                        and communicate about agreed services.
+                    </p>
+
+                    <h3>4. Contact Form</h3>
+
+                    <p>
+                        This website is a static informational
+                        website. The contact form prepares an
+                        email on your device and does not
+                        submit your information to a website
+                        database. Information is received
+                        through our email service when
+                        you choose to send the email.
+                    </p>
+
+                    <h3>5. Hosting and Third-Party Services</h3>
+
+                    <p>
+                        Website hosting and email providers
+                        may process technical and communication
+                        information under their respective
+                        privacy policies.
+                    </p>
+
+                    <h3>6. Website Tracking</h3>
+
+                    <p>
+                        This website does not contain
+                        advertising tracking scripts or
+                        analytics scripts. Hosting providers
+                        may process technical access logs.
+                    </p>
+
+                    <h3>7. Data Retention and Security</h3>
+
+                    <p>
+                        Information is retained as reasonably
+                        necessary for communication,
+                        professional engagements, business
+                        records and applicable legal obligations.
+                        We aim to protect information against
+                        unauthorized access and disclosure.
+                    </p>
+
+                    <h3>8. Privacy Rights and Enquiries</h3>
+
+                    <p>
+                        You may contact us regarding
+                        information you have shared,
+                        applicable privacy rights or
+                        questions about this policy.
+                    </p>
+
+                    <p>
+
+                        Email:
+
+                        <a href="mailto:admin@authorvisibilityagency.com">
+                            admin@authorvisibilityagency.com
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </details>
+
+            <!-- TERMS AND CONDITIONS -->
+
+            <details class="policy" id="terms">
+
+                <summary>Terms & Conditions</summary>
+
+                <div class="policy-content">
+
+                    <h3>1. Scope of Services</h3>
+
+                    <p>
+                        Author Visibility Agency provides
+                        book marketing, literary publicity,
+                        reader engagement, author branding
+                        and creative production services.
+                    </p>
+
+                    <p>
+                        Specific deliverables, fees,
+                        responsibilities and timelines
+                        are established in a written
+                        agreement for each project.
+                    </p>
+
+                    <h3>2. Project Agreements</h3>
+
+                    <p>
+                        Professional services commence
+                        according to the agreed proposal,
+                        payment arrangements and availability
+                        of necessary materials and permissions.
+                    </p>
+
+                    <h3>3. Payments</h3>
+
+                    <p>
+                        Payment amounts, schedules and
+                        any separately authorized advertising
+                        or production expenses are specified
+                        in the relevant project agreement.
+                    </p>
+
+                    <h3>4. Client Responsibilities</h3>
+
+                    <p>
+                        Clients are responsible for providing
+                        accurate information, relevant
+                        permissions, required materials
+                        and timely feedback necessary
+                        to complete agreed activities.
+                    </p>
+
+                    <h3>5. Marketing Outcomes</h3>
+
+                    <p>
+                        Marketing outcomes depend on
+                        market conditions, reader behavior,
+                        publishing arrangements, platform
+                        policies and other external factors.
+                    </p>
+
+                    <p>
+                        Author Visibility Agency does
+                        not guarantee specific sales figures,
+                        bestseller rankings, review counts
+                        or media placements.
+                    </p>
+
+                    <h3>6. Intellectual Property</h3>
+
+                    <p>
+                        Authors retain their existing
+                        intellectual property rights to
+                        their original literary works.
+                        Ownership, licensing and usage
+                        rights relating to newly created
+                        marketing materials and creative
+                        productions are established in
+                        the relevant project agreement.
+                    </p>
+
+                    <h3>7. Creative Production</h3>
+
+                    <p>
+                        Creative production may involve
+                        digital and AI-assisted tools,
+                        subject to agreed project requirements.
+                        Creative direction, approvals,
+                        usage permissions and revision
+                        allowances are established before
+                        or during the agreed production process.
+                    </p>
+
+                    <h3>8. Project Changes and Revisions</h3>
+
+                    <p>
+                        Changes to an agreed project scope
+                        should be established in writing.
+                        Additional work may require a
+                        separate agreement and additional fees.
+                    </p>
+
+                    <h3>9. Cancellation and Refunds</h3>
+
+                    <p>
+                        Cancellation and refund arrangements
+                        are governed by the applicable project
+                        agreement, our Refund Policy and
+                        applicable legal rights.
+                    </p>
+
+                    <h3>10. Contact</h3>
+
+                    <p>
+
+                        Questions concerning these terms
+                        may be sent to:
+
+                        <a href="mailto:admin@authorvisibilityagency.com">
+                            admin@authorvisibilityagency.com
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </details>
+
+            <!-- REFUND POLICY -->
+
+            <details class="policy" id="refund">
+
+                <summary>Refund Policy</summary>
+
+                <div class="policy-content">
+
+                    <h3>1. Customized Professional Services</h3>
+
+                    <p>
+                        Author Visibility Agency provides
+                        customized book marketing and
+                        creative production services tailored
+                        to individual authors and literary works.
+                    </p>
+
+                    <p>
+                        Payment milestones, cancellation
+                        conditions and refund arrangements
+                        are established in the written
+                        agreement for each project.
+                    </p>
+
+                    <h3>2. Cancellation Before Work Begins</h3>
+
+                    <p>
+                        Clients requesting cancellation
+                        before work begins should contact
+                        the agency in writing. Refund
+                        eligibility will be assessed
+                        according to the agreed terms,
+                        applicable rights and any authorized
+                        expenses already incurred.
+                    </p>
+
+                    <h3>3. Cancellation After Work Begins</h3>
+
+                    <p>
+                        Where work has commenced, refund
+                        assessments will take account of
+                        completed deliverables, research,
+                        campaign implementation, production
+                        activities, authorized expenditure
+                        and the applicable project agreement.
+                    </p>
+
+                    <h3>4. Completed Deliverables</h3>
+
+                    <p>
+                        Completed professional services
+                        and delivered materials are
+                        considered when assessing a
+                        refund request, subject to the
+                        applicable agreement and legal rights.
+                    </p>
+
+                    <h3>5. Third-Party Expenses</h3>
+
+                    <p>
+                        Advertising expenditure, production
+                        licenses, software fees and other
+                        authorized third-party expenses
+                        may be subject to separate supplier
+                        refund conditions.
+                    </p>
+
+                    <h3>6. Requesting a Refund</h3>
+
+                    <p>
+                        Clients requesting a refund review
+                        should provide their project name,
+                        relevant invoice information and
+                        the reason for their request.
+                    </p>
+
+                    <p>
+
+                        Refund enquiries should be directed to:
+
+                        <a href="mailto:admin@authorvisibilityagency.com">
+                            admin@authorvisibilityagency.com
+                        </a>
+
+                    </p>
+
+                    <h3>7. Applicable Rights</h3>
+
+                    <p>
+                        Nothing in this policy limits
+                        any consumer or other legal
+                        rights that cannot lawfully be
+                        excluded or restricted.
+                    </p>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     FINAL CALL TO ACTION
+========================================= -->
+
+<section class="final-cta">
+
+    <div class="container">
+
+        <span class="section-label">
+            Your Next Chapter
+        </span>
+
+        <h2>Your story deserves to be discovered.</h2>
+
+        <p>
+            Build a purposeful marketing direction
+            for your book with an agency that values
+            the work behind every page.
+        </p>
+
+        <a href="#contact" class="btn btn-gold">
+
+            Work With Author Visibility Agency &rarr;
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- ========================================
+     FOOTER AND OFFICIAL COMPANY LOGO
+========================================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#home">
+
+                    <img src="./auto%20visi.jpeg"
+                         alt="Author Visibility Agency"
+                         loading="lazy">
+
+                </a>
+
+                <p>
+                    Research-led book marketing,
+                    meaningful reader engagement
+                    and creative storytelling.
+                </p>
+
+                <p style="color:#efd195;margin-top:12px;">
+
+                    More books. More readers. More impact.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Explore</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#about">About Us</a></li>
+
+                    <li><a href="#services">Our Services</a></li>
+
+                    <li><a href="#creative">Creative Studio</a></li>
+
+                    <li><a href="#process">Our Process</a></li>
+
+                    <li><a href="#contact">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Information</h3>
+
+                <ul class="footer-links">
+
+                    <li>
+
+                        <a href="#faq">
+                            Frequently Asked Questions
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#privacy" data-policy="privacy">
+                            Privacy Policy
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#terms" data-policy="terms">
+                            Terms & Conditions
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#refund" data-policy="refund">
+                            Refund Policy
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Get In Touch</h3>
+
+                <p>
+                    General enquiries, marketing
+                    partnerships and creative
+                    project discussions.
+                </p>
+
+                <p style="margin-top:15px;">
+
+                    <a href="mailto:admin@authorvisibilityagency.com">
+                        admin@authorvisibilityagency.com
+                    </a>
+
+                </p>
+
+                <p style="margin-top:18px;">
+                    Working with authors internationally.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                &copy; <span id="year">2026</span>
+                Author Visibility Agency.
+                All rights reserved.
+
+            </p>
+
+            <p>
+
+                Book Marketing & Creative Storytelling
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+
+<button id="backTop"
+        class="back-top"
+        aria-label="Back to top">
+
+    &uarr;
+
+</button>
+
+<!-- ========================================
+     WEBSITE JAVASCRIPT
+========================================= -->
+
+<script>
+
+/* AUTOMATIC COPYRIGHT YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+/* MOBILE NAVIGATION */
+
+const menuToggle =
+    document.getElementById("menuToggle");
+
+const navLinks =
+    document.getElementById("navLinks");
+
+function closeMenu() {
+
+    navLinks.classList.remove("open");
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        "false"
+    );
+
+    menuToggle.innerHTML = "&#9776;";
+
+}
+
+menuToggle.addEventListener("click", function () {
+
+    const isOpen =
+        navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
+    menuToggle.innerHTML =
+        isOpen ? "&times;" : "&#9776;";
+
+});
+
+navLinks.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", closeMenu);
+
+});
+
+document.addEventListener("keydown", function (event) {
+
+    if (event.key === "Escape") {
+
+        closeMenu();
+
+    }
+
+});
+
+/* AUTOMATIC SERVICE SELECTION */
+
+document.querySelectorAll("[data-service]").forEach(
+    function (link) {
+
+        link.addEventListener("click", function () {
+
+            const service =
+                link.getAttribute("data-service");
+
+            document.getElementById("service").value =
+                service;
+
+        });
+
+    }
+);
+
+/* OPEN LEGAL POLICIES */
+
+document.querySelectorAll("[data-policy]").forEach(
+    function (link) {
+
+        link.addEventListener("click", function () {
+
+            const policy = document.getElementById(
+                link.getAttribute("data-policy")
+            );
+
+            if (policy) {
+
+                policy.open = true;
+
+            }
+
+        });
+
+    }
+);
+
+function openLinkedPolicy() {
+
+    const id =
+        window.location.hash.slice(1);
+
+    if (["privacy", "terms", "refund"].includes(id)) {
+
+        const policy =
+            document.getElementById(id);
+
+        if (policy) {
+
+            policy.open = true;
+
+        }
+
+    }
+
+}
+
+window.addEventListener(
+    "hashchange",
+    openLinkedPolicy
+);
+
+openLinkedPolicy();
+
+/* CONTACT FORM */
+
+document.getElementById("contactForm")
+    .addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const name =
+            document.getElementById("name").value.trim();
+
+        const email =
+            document.getElementById("email").value.trim();
+
+        const book =
+            document.getElementById("book").value.trim();
+
+        const service =
+            document.getElementById("service").value;
+
+        const message =
+            document.getElementById("message").value.trim();
+
+        const subject =
+            "New Author Enquiry - " + book;
+
+        const body =
+            "Dear Author Visibility Agency,\n\n" +
+            "I would like to enquire about your services.\n\n" +
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n" +
+            "Book Title: " + book + "\n" +
+            "Service of Interest: " + service + "\n\n" +
+            "Project Details:\n" + message + "\n\n" +
+            "Kind regards,\n" + name;
+
+        window.location.href =
+            "mailto:admin@authorvisibilityagency.com" +
+            "?subject=" + encodeURIComponent(subject) +
+            "&body=" + encodeURIComponent(body);
+
+    });
+
+/* BACK TO TOP */
+
+const backTop =
+    document.getElementById("backTop");
+
+window.addEventListener("scroll", function () {
+
+    backTop.classList.toggle(
+        "visible",
+        window.scrollY > 500
+    );
+
+}, { passive: true });
+
+backTop.addEventListener("click", function () {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+</script>
+
+</body>
+</html>
